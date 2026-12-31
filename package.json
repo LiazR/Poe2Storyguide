@@ -8,7 +8,8 @@
     "dev:vite": "vite",
     "build": "vite build && node scripts/inline-dist.mjs",
     "preview": "vite preview",
-    "content:sync": "node scripts/sync-content.mjs"
+    "content:sync": "node scripts/sync-content.mjs",
+    "lint:mermaid": "mermaid-lint"
   },
   "dependencies": {
     "react": "^19.1.0",
@@ -16,6 +17,7 @@
     "react-router-dom": "^7.6.2"
   },
   "devDependencies": {
+    "@mermaid-lint/cli": "0.89.0",
     "@tailwindcss/vite": "^4.1.8",
     "@types/node": "^25.9.1",
     "@types/react": "^19.1.6",

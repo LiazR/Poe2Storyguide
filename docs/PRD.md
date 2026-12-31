@@ -208,7 +208,7 @@ flowchart TD
     E --> G[进入章节工作台]
     F --> G
     G --> H[flowIndex = 0 或恢复存档]
-    H --> I[selectedNodeId = flowOrder[flowIndex]]
+    H --> I["selectedNodeId = flowOrder[flowIndex]"]
     I --> J[中栏地图高亮 + 右栏详情与配图]
 ```
 
@@ -222,7 +222,7 @@ flowchart TD
     C -->|否| E[中栏缩放地图对照 / 看配图]
     E --> B
     D --> F[当前节点记入 completed；flowIndex++]
-    F --> G[selectedNodeId = flowOrder[flowIndex]]
+    F --> G["selectedNodeId = flowOrder[flowIndex]"]
     G --> H[右栏切换下一节点详情；地图编号联动]
     H --> B
 ```
